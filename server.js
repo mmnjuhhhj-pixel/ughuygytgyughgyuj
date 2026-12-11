@@ -8,7 +8,7 @@ app.use(express.json({ limit: '15mb' }));
 
 // তোমার Gemini API Key এখানে বা .env ফাইলে রাখবে
 const ai = new GoogleGenAI({
-  apiKey: process.env.GEMINI_API_KEY || "AIzaSyB-j61S_9EIRz2egDsqZC0UZwURZlZl5_4"
+  apiKey: process.env.GEMINI_API_KEY || "GEMINI_API_KEY"
 });
 
 app.post('/api/edit-face', async (req, res) => {
